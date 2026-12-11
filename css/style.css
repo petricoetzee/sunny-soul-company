@@ -539,6 +539,14 @@ p:last-child { margin-bottom: 0; }
 }
 
 .gallery-item--wide { grid-column: span 2; aspect-ratio: 4/3; }
+/* Mixed wide + standard tiles: let standard tiles fill the row height instead of leaving a gap.
+   aspect-ratio must be released here, otherwise the stretched height widens the tile into its neighbour. */
+.gallery-grid--stretch .gallery-item:not(.gallery-item--wide) { align-self: stretch; aspect-ratio: auto; min-width: 0; }
+@media (max-width: 768px) {
+  /* Tablet/phone: wide tiles no longer span 2 columns, so make every tile an even square */
+  .gallery-grid--stretch .gallery-item:not(.gallery-item--wide),
+  .gallery-grid--stretch .gallery-item.gallery-item--wide { aspect-ratio: 1/1; align-self: auto; }
+}
 .gallery-item--tall { grid-row: span 2; }
 
 .gallery-item img {

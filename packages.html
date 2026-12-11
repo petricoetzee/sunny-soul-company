@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kombi Packages | Waiheke Wanderlove | The Sunny Soul Company</title>
+  <meta name="description" content="Waiheke Wanderlove Kombi packages from The Sunny Soul Company - romantic picnics for two from $990, elopements from $1,500, plus wedding-week experiences and wellness days, all with Solana the 1969 Kombi.">
+  <meta name="keywords" content="Waiheke Island romantic picnic, Waiheke elopement package, Kombi picnic Waiheke, Waiheke proposal picnic, Waiheke wedding packages, Kombi van Waiheke Island, Waiheke Wanderlove">
+  <link rel="canonical" href="https://www.thesunnysoulcompany.co.nz/packages">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Waiheke Wanderlove Kombi Packages",
+    "provider": {
+      "@type": "Organization",
+      "name": "The Sunny Soul Company"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Waiheke Island, Auckland, New Zealand"
+    },
+    "description": "Romantic picnics for two and elopement packages on Waiheke Island, with Solana the 1969 Kombi and a private chauffeur.",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Waiheke Wanderlove Packages",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Romantic Picnic for Two",
+          "price": "990",
+          "priceCurrency": "NZD",
+          "description": "Packages start from $990. Includes Solana the Kombi with private chauffeur, return transport, a styled picnic platter for two and a bottle of bubbles."
+        },
+        {
+          "@type": "Offer",
+          "name": "Elopement Package",
+          "price": "1500",
+          "priceCurrency": "NZD",
+          "description": "Packages start from $1,500 NZD. Includes a registered celebrant, personalised ceremony script, Solana the Kombi with private chauffeur and a signing table."
+        }
+      ]
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <style>
+    /* Jump links under the intro */
+    .pkg-jump {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .pkg-jump a {
+      padding: 10px 20px;
+      border-radius: 50px;
+      border: 2px solid var(--copper);
+      color: var(--copper);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+    .pkg-jump a:hover { background: var(--copper); color: var(--white); }
+
+    /* Package rows and price */
+    .pkg-row + .pkg-row { margin-top: 72px; }
+
+    .pkg-price { margin: 22px 0 8px; }
+    .pkg-price__from {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+    .pkg-price__amount {
+      font-family: var(--font-heading);
+      font-size: 3.2rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--copper);
+    }
+    .pkg-price__unit {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: var(--text-light);
+    }
+
+    /* "What's included" card */
+    .pkg-card {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 40px;
+      margin-top: 64px;
+      padding: 44px;
+      background: var(--cream);
+      border: 1px solid var(--cream-dark);
+      border-radius: var(--radius);
+    }
+    .section--cream .pkg-card { background: var(--white); }
+
+    .pkg-card h3 { margin-bottom: 4px; }
+
+    .pkg-list {
+      columns: 2;
+      column-gap: 32px;
+      margin-top: 18px;
+    }
+    .pkg-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      break-inside: avoid;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+      color: var(--text-light);
+    }
+    .pkg-list li::before {
+      content: '✦';
+      color: var(--copper);
+      font-size: 0.7rem;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .pkg-note {
+      margin: 18px 0 0;
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--text-light);
+    }
+
+    .pkg-card__extras {
+      padding-left: 32px;
+      border-left: 1px solid var(--cream-dark);
+    }
+    .pkg-card__extras h4 {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+    .pkg-card__extras p { font-size: 0.92rem; margin-bottom: 4px; }
+
+    /* Experience cards */
+    .pkg-who {
+      font-size: 0.78rem !important;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 10px !important;
+    }
+    .pkg-activities {
+      margin-top: 14px !important;
+      padding-top: 14px;
+      border-top: 1px solid var(--cream-dark);
+      font-size: 0.88rem !important;
+    }
+    .pkg-activities strong { color: var(--text); }
+
+    @media (max-width: 900px) {
+      .pkg-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 32px 24px;
+        margin-top: 48px;
+      }
+      .pkg-card__extras {
+        padding-left: 0;
+        border-left: 0;
+        padding-top: 24px;
+        border-top: 1px solid var(--cream-dark);
+      }
+      .pkg-list { columns: 1; }
+      .pkg-row + .pkg-row { margin-top: 56px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav nav--solid" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="The Sunny Soul Company - Home">
+        <img src="images/logo.png" alt="The Sunny Soul Company logo">
+      </a>
+      <div class="nav__overlay"></div>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"          class="nav__link">Home</a></li>
+        <li><a href="celebrant.html"      class="nav__link">Celebrant</a></li>
+        <li><a href="kombi-hire.html"     class="nav__link">Book Solana</a></li>
+        <li><a href="packages.html"       class="nav__link">Packages</a></li>
+        <li><a href="about.html"          class="nav__link">About Linda</a></li>
+        <li><a href="gallery.html"        class="nav__link">Gallery</a></li>
+        <li><a href="happy-clients.html"  class="nav__link">Happy Clients</a></li>
+        <li><a href="faq.html"            class="nav__link">FAQ</a></li>
+        <li><a href="contact.html"        class="nav__link nav__cta">Get in Touch</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero--inner" style="padding-top:var(--nav-height);" aria-label="Packages hero">
+    <div class="hero__bg" style="background-image: url('images/waiheke-wanderlove-sunset-picnic-kombi.jpg'); background-position: center 28%;"></div>
+    <div class="hero__overlay"></div>
+    <div class="container">
+      <div class="hero__content hero--center" style="text-align:center; margin:0 auto;">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <span>Packages</span>
+        </nav>
+        <span class="eyebrow" style="color:rgba(255,255,255,0.7);">Waiheke Wanderlove</span>
+        <h1>Kombi Packages for<br><em>Your Love Story</em></h1>
+        <p>Romantic picnics, elopements and Waiheke wedding-week experiences - with Solana, our 1969 Kombi, at the heart of every one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section section--cream">
+    <div class="container container--narrow">
+      <div class="text-center reveal">
+        <span class="eyebrow">Waiheke Wanderlove</span>
+        <h2>Heartfelt Celebrations, Waiheke Style</h2>
+        <p>The Sunny Soul Company is all about creating heartfelt, meaningful celebrations around the beautiful connection you share - with personalised, Waiheke-styled packages that include our gorgeous 1969 Kombi, Solana.</p>
+        <p>Solana (meaning sunshine, or sunny place) is more than just a vintage Kombi van - she's a time machine that brings a sense of historic good vibes. With her iconic 1969 curves and a heart that hums, she's been lovingly restored to keep her authenticity and her blend of classic and retro charm, turning your travel time into a journey just as memorable as the destination.</p>
+        <nav class="pkg-jump" aria-label="Jump to a package">
+          <a href="#picnics">Romantic Picnics</a>
+          <a href="#elopements">Elopements</a>
+          <a href="#experiences">Wedding Week Experiences</a>
+          <a href="#wellness">Wellness</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- Romantic Picnics -->
+  <section class="section" id="picnics">
+    <div class="container">
+
+      <div class="two-col pkg-row">
+        <div class="two-col__img reveal">
+          <img
+            src="images/waiheke-wanderlove-sunset-picnic-kombi.jpg"
+            alt="A couple toasting with bubbles at a romantic sunset picnic beside Solana the 1969 Kombi, overlooking the water on Waiheke Island"
+            loading="lazy">
+        </div>
+        <div class="two-col__text reveal reveal--delay-2">
+          <span class="eyebrow">Romantic Picnics for Two</span>
+          <h2>A Picnic Designed Around Your Love Story</h2>
+          <p>Fancy escaping to Waiheke Island for a romantic picnic designed around your love story?</p>
+          <p>Set among the island's natural beauty and coastal charms, and thoughtfully styled to feel intimate, laid-back and completely unique to you both.</p>
+          <div class="pkg-price">
+            <span class="pkg-price__from">Packages start from</span>
+            <span class="pkg-price__amount">$990</span>
+          </div>
+          <a href="contact.html" class="btn btn--primary" style="margin-top:12px;">Enquire About a Picnic</a>
+        </div>
+      </div>
+
+      <div class="two-col two-col--reverse pkg-row">
+        <div class="two-col__img reveal">
+          <img
+            src="images/waiheke-wanderlove-proposal-she-said-yes.jpg"
+            alt="A joyful couple celebrating a proposal on Waiheke Island, holding a card that reads 'she said yes'"
+            loading="lazy">
+        </div>
+        <div class="two-col__text reveal reveal--delay-2">
+          <span class="eyebrow">Any Excuse for Romance</span>
+          <h2>First Dates, Proposals &amp; Anniversaries</h2>
+          <p>Impress on a first date. Pop the question you've been meaning to ask. Celebrate Valentine's Day or an anniversary. Or simply because you want some special time with your favourite person.</p>
+          <div class="venue-tags">
+            <span class="venue-tag">First date</span>
+            <span class="venue-tag">Proposal</span>
+            <span class="venue-tag">Valentine's Day</span>
+            <span class="venue-tag">Anniversary</span>
+            <span class="venue-tag">Just because</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pkg-card reveal">
+        <div>
+          <h3>What's Included</h3>
+          <ul class="pkg-list">
+            <li>Solana the Kombi with private chauffeur</li>
+            <li>Transport from your pick-up address to the picnic location</li>
+            <li>Classic picnic set-up, with sun umbrella if required</li>
+            <li>Waiheke-styled picnic platter for two, with picnic utensils</li>
+            <li>Complimentary bottle of bubbles with flutes</li>
+            <li>Bottle of Waiheke sparkling water</li>
+            <li>Chilly bin &amp; ice</li>
+            <li>Towels provided, in case you'd like a swim</li>
+            <li>Return transport to your pick-up address</li>
+            <li>2 hours at your special location</li>
+          </ul>
+          <p class="pkg-note">A 3-hour package on the day, including pick-up and return transport.</p>
+        </div>
+        <div class="pkg-card__extras">
+          <h4>Added Extras</h4>
+          <p>Can be arranged on request:</p>
+          <div class="venue-tags">
+            <span class="venue-tag">Bouquet of flowers</span>
+            <span class="venue-tag">Cake / sweet treats</span>
+            <span class="venue-tag">Photographer</span>
+            <span class="venue-tag">Cabana &amp; deckchairs</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Elopements -->
+  <section class="section section--cream" id="elopements">
+    <div class="container">
+
+      <div class="two-col two-col--reverse pkg-row">
+        <div class="two-col__img reveal">
+          <img
+            src="images/waiheke-wanderlove-elopement-ceremony-kombi.jpg"
+            alt="Linda officiating an elopement ceremony beside a flower-dressed Kombi, with a couple holding hands overlooking the Hauraki Gulf on Waiheke Island"
+            loading="lazy">
+        </div>
+        <div class="two-col__text reveal reveal--delay-2">
+          <span class="eyebrow">Elopements</span>
+          <h2>Elope the Waiheke Way</h2>
+          <p>Celebrate your love the Waiheke way. Our elopement package brings together the beautiful island scenery and sparkling coastline, and covers the necessary details so you can just focus on each other.</p>
+          <p>Unhurried, personal and full of heart, it's a simple, memorable way to say "I do" while making your Waiheke escape part of your story.</p>
+          <div class="pkg-price">
+            <span class="pkg-price__from">Packages start from</span>
+            <span class="pkg-price__amount">$1,500 <span class="pkg-price__unit">NZD</span></span>
+          </div>
+          <a href="contact.html" class="btn btn--primary" style="margin-top:12px;">Enquire About an Elopement</a>
+        </div>
+      </div>
+
+      <div class="pkg-card reveal">
+        <div>
+          <h3>What's Included</h3>
+          <ul class="pkg-list">
+            <li>Solana the Kombi dressed in an ivory satin ribbon, with private chauffeur</li>
+            <li>Registered Marriage &amp; Civil Union Celebrant</li>
+            <li>Assistance with your marriage licence application</li>
+            <li>Witnesses sourced if required ($50 per person)</li>
+            <li>Personalised ceremony script, printed as a gift to take away</li>
+            <li>Help with your vows if required</li>
+            <li>Advice on a selection of outdoor ceremony locations to choose from</li>
+            <li>Transport from your pick-up address to your chosen ceremony location</li>
+            <li>Signing table with cloth &amp; covered chair</li>
+            <li>Complimentary bottle of bubbles with flutes</li>
+            <li>Photo time with Solana before and after the ceremony</li>
+            <li>Return transport if required</li>
+          </ul>
+          <p class="pkg-note">A maximum 3-hour package on the day, including pick-up and return transport.</p>
+        </div>
+        <div class="pkg-card__extras">
+          <h4>Added Extras</h4>
+          <p>Can be arranged on request:</p>
+          <div class="venue-tags">
+            <span class="venue-tag">Photographer</span>
+            <span class="venue-tag">Bouquet of flowers</span>
+            <span class="venue-tag">Cake / sweet treats</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Wedding Week Experiences -->
+  <section class="section" id="experiences">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:52px;">
+        <span class="eyebrow">Wedding Week Experiences</span>
+        <h2>Make a Day of It</h2>
+        <p style="max-width:620px; margin:0 auto;">Other packages around your wedding can be created by choosing a few experiences to fit into a great day out (subject to availability).</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal reveal--delay-1">
+          <span class="feature-card__icon">⛳</span>
+          <h4>Boys Day Out</h4>
+          <p class="pkg-who">Groomsmen / Dads / Brothers / Uncles</p>
+          <p>When the boys are at a loose end before the big day!</p>
+          <p class="pkg-activities"><strong>Choose from:</strong> golf (9 holes or virtual), lunch at The Heke, whisky or beer tasting, archery, laser shooting, mini putt, wine tasting, eco zip, paddle boarding.</p>
+        </div>
+        <div class="feature-card reveal reveal--delay-2">
+          <span class="feature-card__icon">🥂</span>
+          <h4>Girls Day Out</h4>
+          <p class="pkg-who">Bride / Maids / Mums / Sisters / Aunties</p>
+          <p>A hens party, or a day for the mums and aunties to keep them busy!</p>
+          <p class="pkg-activities"><strong>Choose from:</strong> Alembics scent session, lunch, wine tasting or gin blending, paint &amp; sip, tea blending, Tahitian dance class, body &amp; facial massage.</p>
+        </div>
+        <div class="feature-card reveal reveal--delay-3">
+          <span class="feature-card__icon">💐</span>
+          <h4>Meet the Vendors Day</h4>
+          <p class="pkg-who">Couples &amp; planning parties</p>
+          <p>Visit all the Waiheke wedding vendors you plan to meet before booking them, and stop off somewhere yummy for lunch along the way.</p>
+        </div>
+      </div>
+
+      <div class="two-col pkg-row" style="margin-top:72px;">
+        <div class="two-col__img reveal">
+          <img
+            src="images/waiheke-wanderlove-family-beach-picnic-kombi.jpg"
+            alt="Families sharing a beach picnic beside Solana the Kombi, with beach volleyball and cricket on the sand on Waiheke Island"
+            loading="lazy">
+        </div>
+        <div class="two-col__text reveal reveal--delay-2">
+          <span class="eyebrow">Meet &amp; Greet Family Picnics</span>
+          <h2>Pre &amp; Post Wedding Family Picnics</h2>
+          <p>A family beach picnic day, where the wedding couple's families get to know each other a little more - spending some quality time together before or after the big day.</p>
+          <div class="venue-tags">
+            <span class="venue-tag">Cabanas</span>
+            <span class="venue-tag">Deck chairs</span>
+            <span class="venue-tag">Picnic platters</span>
+            <span class="venue-tag">Chilly bins &amp; ice</span>
+            <span class="venue-tag">Towels</span>
+            <span class="venue-tag">Beach cricket</span>
+            <span class="venue-tag">Volleyball</span>
+            <span class="venue-tag">Kayaks</span>
+            <span class="venue-tag">Paddleboards</span>
+          </div>
+          <a href="contact.html" class="btn btn--primary" style="margin-top:24px;">Plan Your Day Out</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wellness -->
+  <section class="section section--cream" id="wellness">
+    <div class="container container--narrow">
+      <div class="text-center reveal">
+        <span class="eyebrow">Wellness Packages</span>
+        <h2>Slow Down &amp; Soak It In</h2>
+        <p style="max-width:560px; margin:0 auto 8px;">Wellness packages are subject to availability - choose from:</p>
+        <div class="venue-tags" style="justify-content:center; margin-top:24px;">
+          <span class="venue-tag">Yoga</span>
+          <span class="venue-tag">Guided walks</span>
+          <span class="venue-tag">Tai chi</span>
+          <span class="venue-tag">Eco sauna</span>
+          <span class="venue-tag">Qigong</span>
+          <span class="venue-tag">Tea blending</span>
+          <span class="venue-tag">Honey &amp; olive oil tastings</span>
+          <span class="venue-tag">Honey beehive experience</span>
+          <span class="venue-tag">Alembics blend bar</span>
+          <span class="venue-tag">Organic wine tastings</span>
+          <span class="venue-tag">Chocolate tasting</span>
+          <span class="venue-tag">Sacred blessing sanctuary</span>
+          <span class="venue-tag">Infrared sauna</span>
+          <span class="venue-tag">Organic foodie stops &amp; picnics</span>
+          <span class="venue-tag">Beach time &amp; clothing-optional swimming</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <span class="eyebrow" style="color:rgba(255,255,255,0.7);">Ready to Plan?</span>
+      <h2>Let's Create Your Waiheke Wanderlove</h2>
+      <p>Tell Linda what you have in mind and she'll shape a package around your story - whether it's a picnic for two, an elopement, or a full day of wedding-week fun.</p>
+      <div class="cta-banner__buttons">
+        <a href="contact.html" class="btn btn--white">Send an Enquiry</a>
+        <a href="kombi-hire.html" class="btn btn--white">Book Solana</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__brand-name">The Sunny Soul Company</span>
+          <p>Waiheke Island wedding celebrant and owner of Solana - a 1969 Kombi van bringing retro charm and soul to your special day.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/sunny_soul_co_waiheke?igsh=Y200ODVpang0bDlr&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://wa.me/64224206634" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h5>Services</h5>
+          <ul class="footer__links">
+            <li><a href="celebrant.html">Celebrant Services</a></li>
+            <li><a href="kombi-hire.html">Kombi Bookings</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Explore</h5>
+          <ul class="footer__links">
+            <li><a href="about.html">About Linda</a></li>
+            <li><a href="happy-clients.html">Happy Clients</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="celebrant.html#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul class="footer__contact">
+            <li>📍 Waiheke Island, Auckland, NZ</li>
+            <li>📞 <a href="tel:+64224206634">+64 (0) 22 420 6634</a></li>
+            <li>✉️ <a href="mailto:thesunnysoulcompany@gmail.com">thesunnysoulcompany@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 The Sunny Soul Company. All rights reserved. Waiheke Island, New Zealand.</p>
+        <p>Made by <a href="https://www.waihekeai.co.nz" target="_blank" rel="noopener">Waiheke AI Solutions</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
