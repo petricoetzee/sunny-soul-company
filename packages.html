@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kombi Packages | Waiheke Wanderlove | The Sunny Soul Company</title>
-  <meta name="description" content="Waiheke Wanderlove Kombi packages from The Sunny Soul Company - romantic picnics for two from $990, elopements from $1,500, plus wedding-week experiences and wellness days, all with Solana the 1969 Kombi.">
+  <meta name="description" content="Waiheke Wanderlove Kombi packages from The Sunny Soul Company - romantic picnics for two from $990, elopements from $1,500, plus wedding-week experiences, all with Solana the 1969 Kombi.">
   <meta name="keywords" content="Waiheke Island romantic picnic, Waiheke elopement package, Kombi picnic Waiheke, Waiheke proposal picnic, Waiheke wedding packages, Kombi van Waiheke Island, Waiheke Wanderlove">
   <link rel="canonical" href="https://www.thesunnysoulcompany.nz/packages.html">
 
@@ -31,7 +31,7 @@
           "name": "Romantic Picnic for Two",
           "price": "990",
           "priceCurrency": "NZD",
-          "description": "Packages start from $990. Includes Solana the Kombi with private chauffeur, return transport, a styled picnic platter for two and a bottle of bubbles."
+          "description": "Packages start from $990. Includes Solana the Kombi with private chauffeur, return transport, a styled picnic platter for two and a bottle of 0% bubbles."
         },
         {
           "@type": "Offer",
@@ -69,6 +69,25 @@
       transition: var(--transition);
     }
     .pkg-jump a:hover { background: var(--copper); color: var(--white); }
+
+    /* "Illustrative image" label - remove these spans when real photos replace the illustrations */
+    .two-col__img--illustrative { position: relative; }
+    .pkg-illustrative {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      padding: 5px 12px;
+      border-radius: 50px;
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.3;
+      pointer-events: none;
+    }
+    .pkg-illustrative--hero { left: auto; right: 20px; bottom: 16px; z-index: 3; }
 
     /* Package rows and price */
     .pkg-row + .pkg-row { margin-top: 72px; }
@@ -216,6 +235,7 @@
   <section class="hero hero--inner" style="padding-top:var(--nav-height);" aria-label="Packages hero">
     <div class="hero__bg" style="background-image: url('images/waiheke-wanderlove-sunset-picnic-kombi.jpg'); background-position: center 28%;"></div>
     <div class="hero__overlay"></div>
+    <span class="pkg-illustrative pkg-illustrative--hero">Illustrative image</span>
     <div class="container">
       <div class="hero__content hero--center" style="text-align:center; margin:0 auto;">
         <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -242,7 +262,6 @@
           <a href="#picnics">Romantic Picnics</a>
           <a href="#elopements">Elopements</a>
           <a href="#experiences">Wedding Week Experiences</a>
-          <a href="#wellness">Wellness</a>
         </nav>
       </div>
     </div>
@@ -253,11 +272,12 @@
     <div class="container">
 
       <div class="two-col pkg-row">
-        <div class="two-col__img reveal">
+        <div class="two-col__img two-col__img--illustrative reveal">
           <img
             src="images/waiheke-wanderlove-sunset-picnic-kombi.jpg"
             alt="A couple toasting with bubbles at a romantic sunset picnic beside Solana the 1969 Kombi, overlooking the water on Waiheke Island"
             loading="lazy">
+          <span class="pkg-illustrative">Illustrative image</span>
         </div>
         <div class="two-col__text reveal reveal--delay-2">
           <span class="eyebrow">Romantic Picnics for Two</span>
@@ -273,11 +293,12 @@
       </div>
 
       <div class="two-col two-col--reverse pkg-row">
-        <div class="two-col__img reveal">
+        <div class="two-col__img two-col__img--illustrative reveal">
           <img
             src="images/waiheke-wanderlove-proposal-she-said-yes.jpg"
             alt="A joyful couple celebrating a proposal on Waiheke Island, holding a card that reads 'she said yes'"
             loading="lazy">
+          <span class="pkg-illustrative">Illustrative image</span>
         </div>
         <div class="two-col__text reveal reveal--delay-2">
           <span class="eyebrow">Any Excuse for Romance</span>
@@ -301,7 +322,7 @@
             <li>Transport from your pick-up address to the picnic location</li>
             <li>Classic picnic set-up, with sun umbrella if required</li>
             <li>Waiheke-styled picnic platter for two, with picnic utensils</li>
-            <li>Complimentary bottle of bubbles with flutes</li>
+            <li>Bottle of 0% bubbles &amp; flutes</li>
             <li>Bottle of Waiheke sparkling water</li>
             <li>Chilly bin &amp; ice</li>
             <li>Towels provided, in case you'd like a swim</li>
@@ -330,11 +351,12 @@
     <div class="container">
 
       <div class="two-col two-col--reverse pkg-row">
-        <div class="two-col__img reveal">
+        <div class="two-col__img two-col__img--illustrative reveal">
           <img
             src="images/waiheke-wanderlove-elopement-ceremony-kombi.jpg"
             alt="Linda officiating an elopement ceremony beside a flower-dressed Kombi, with a couple holding hands overlooking the Hauraki Gulf on Waiheke Island"
             loading="lazy">
+          <span class="pkg-illustrative">Illustrative image</span>
         </div>
         <div class="two-col__text reveal reveal--delay-2">
           <span class="eyebrow">Elopements</span>
@@ -362,7 +384,7 @@
             <li>Advice on a selection of outdoor ceremony locations to choose from</li>
             <li>Transport from your pick-up address to your chosen ceremony location</li>
             <li>Signing table with cloth &amp; covered chair</li>
-            <li>Complimentary bottle of bubbles with flutes</li>
+            <li>Bottle of 0% bubbles &amp; flutes</li>
             <li>Photo time with Solana before and after the ceremony</li>
             <li>Return transport if required</li>
           </ul>
@@ -404,7 +426,7 @@
           <h4>Girls Day Out</h4>
           <p class="pkg-who">Bride / Maids / Mums / Sisters / Aunties</p>
           <p>A hens party, or a day for the mums and aunties to keep them busy!</p>
-          <p class="pkg-activities"><strong>Choose from:</strong> Alembics scent session, lunch, wine tasting or gin blending, paint &amp; sip, tea blending, Tahitian dance class, body &amp; facial massage.</p>
+          <p class="pkg-activities"><strong>Choose from:</strong> Alembics scent session, lunch, wine/gin/vodka tasting, tea blending, Tahitian dance class, body &amp; facial massage.</p>
         </div>
         <div class="feature-card reveal reveal--delay-3">
           <span class="feature-card__icon">💐</span>
@@ -415,11 +437,12 @@
       </div>
 
       <div class="two-col pkg-row" style="margin-top:72px;">
-        <div class="two-col__img reveal">
+        <div class="two-col__img two-col__img--illustrative reveal">
           <img
             src="images/waiheke-wanderlove-family-beach-picnic-kombi.jpg"
             alt="Families sharing a beach picnic beside Solana the Kombi, with beach volleyball and cricket on the sand on Waiheke Island"
             loading="lazy">
+          <span class="pkg-illustrative">Illustrative image</span>
         </div>
         <div class="two-col__text reveal reveal--delay-2">
           <span class="eyebrow">Meet &amp; Greet Family Picnics</span>
@@ -437,34 +460,6 @@
             <span class="venue-tag">Paddleboards</span>
           </div>
           <a href="contact.html" class="btn btn--primary" style="margin-top:24px;">Plan Your Day Out</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Wellness -->
-  <section class="section section--cream" id="wellness">
-    <div class="container container--narrow">
-      <div class="text-center reveal">
-        <span class="eyebrow">Wellness Packages</span>
-        <h2>Slow Down &amp; Soak It In</h2>
-        <p style="max-width:560px; margin:0 auto 8px;">Wellness packages are subject to availability - choose from:</p>
-        <div class="venue-tags" style="justify-content:center; margin-top:24px;">
-          <span class="venue-tag">Yoga</span>
-          <span class="venue-tag">Guided walks</span>
-          <span class="venue-tag">Tai chi</span>
-          <span class="venue-tag">Eco sauna</span>
-          <span class="venue-tag">Qigong</span>
-          <span class="venue-tag">Tea blending</span>
-          <span class="venue-tag">Honey &amp; olive oil tastings</span>
-          <span class="venue-tag">Honey beehive experience</span>
-          <span class="venue-tag">Alembics blend bar</span>
-          <span class="venue-tag">Organic wine tastings</span>
-          <span class="venue-tag">Chocolate tasting</span>
-          <span class="venue-tag">Sacred blessing sanctuary</span>
-          <span class="venue-tag">Infrared sauna</span>
-          <span class="venue-tag">Organic foodie stops &amp; picnics</span>
-          <span class="venue-tag">Beach time &amp; clothing-optional swimming</span>
         </div>
       </div>
     </div>
